@@ -51,7 +51,7 @@ header{
 .blocks {
     display: grid;
     margin: 50px;
-    grid-template-columns: 20% 20%;
+    grid-template-columns: 30% 30%;
     grid-template-rows: 200px 200px;
     column-gap: 40px;
     row-gap: 40px;
@@ -59,9 +59,14 @@ header{
     align-content: center;
 }
 
-span, .title-name {
+.logo, .title-name {
     font-size: 3.75rem;
     font-family: 'Gropled', monospace;
+    color: var(--color2);
+}
+
+.logo {
+    text-decoration: none;
 }
 
 span {
@@ -218,10 +223,15 @@ dfn {
         display: none;
     }
 
+    .internal-menu {
+        gap: 16px;
+    }
+
     .blocks {
         margin: 40px;
-        grid-template-columns: 50%;
+        grid-template-columns: 70%;
         grid-template-rows: 100px 100px 100px;
+        column-gap: 20px;
     }
 
     .block1-inet {
