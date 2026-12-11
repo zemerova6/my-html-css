@@ -1,0 +1,240 @@
+
+* {
+    box-sizing: border-box; /* рамки и внутренние отступы включаются внутрь заданных процентов размера */
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color1: #302F2C;
+    --color2: #EFEDE3;
+}
+
+@font-face {
+    font-family: 'Gropled';
+    src: url('./font/Gropled-Bold.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Monaco';
+    src: url('./font/Monaco.ttf') format('truetype');
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-size: 10px;
+}
+
+body {
+    background-color: var(--color1);
+    color: var(--color2);
+}
+
+footer {
+    padding-top: 30px;
+    padding-bottom: 40px;
+    margin: 40px;
+    border-top: 2px solid var(--color2);
+    font-size: 2rem;
+    font-family: 'Monaco', monospace;
+    text-align: center;
+}
+
+header{
+    display: flex;
+    margin: 30px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blocks {
+    display: grid;
+    margin: 50px;
+    grid-template-columns: 20% 20%;
+    grid-template-rows: 200px 200px;
+    column-gap: 40px;
+    row-gap: 40px;
+    justify-content: center;
+    align-content: center;
+}
+
+span, .title-name {
+    font-size: 3.75rem;
+    font-family: 'Gropled', monospace;
+}
+
+span {
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 2.9rem;
+    font-family: 'Monaco', monospace;
+    font-weight: normal;
+    text-align: center;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+p, ol, ul{
+    font-size: 2.5rem;
+    font-family: 'Monaco', monospace;
+    padding-left: 40px;
+    padding-bottom: 20px;
+    padding-right: 40px;
+}
+
+ol, ul {
+    padding-left: 100px;
+}
+
+pre {
+    font-size: 2.5rem;
+}
+
+code {
+    color: pink;
+}
+
+dfn {
+    font-style: normal;
+    font-weight: bold;
+}
+
+.imgs {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.imgs img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+}
+
+.header-menu a, .internal-menu a, .greetings {
+    color: var(--color2);
+    font-size: 2.5rem;
+    font-family: 'Monaco', monospace;
+}
+
+.header-menu a{
+    text-decoration: none;
+}
+
+.greetings {
+    width: 80%;
+    margin: 0 auto;
+    font-weight: normal;
+    text-align: center;
+}
+
+.title-name {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    width: 95%; 
+    margin: 0 auto;
+}
+
+.title-name::before {
+    content: "";
+    flex-grow: 1;
+    height: 2px;
+    background-color: var(--color2);
+}
+
+.title-name::after {
+    content: "";
+    flex-grow: 1;
+    height: 2px;
+    background-color: var(--color2);
+}
+
+.header-menu {
+    display: flex;
+    padding-right: 40px;
+    gap: 20px;
+}
+
+.internal-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 40px;
+    gap: 20px;
+    color: var(--color2);
+    font-size: 2.5rem;
+    font-family: 'Monaco', monospace;
+}
+
+.blocks a{
+    text-decoration: none;
+    color: var(--color1);
+}
+
+.block1-inet, .block2-html, .block3-css, .block4-js, .block5-react {
+    text-align: center;
+    align-content: center;
+    border-radius: 30px;
+    font-size: 3.75rem;
+    font-family: 'Gropled', monospace;
+    color: var(--color1);
+    background-color: var(--color2);
+    transition: 0.3s;
+}
+
+.block1-inet:hover, .block2-html:hover, .block3-css:hover, .block4-js:hover, .block5-react:hover {
+    background-color: pink;
+}
+
+.block1-inet {
+    grid-row: 1 / 3;
+}
+
+@media screen and (max-width:1000px){
+    html, body {
+        font-size: 8px;
+    }
+
+    header {
+        padding-left: 0;
+        justify-content: center;
+    }
+
+    span {
+        font-family: 'Gropled', monospace;
+    }
+
+    header a {
+        color: var(--color2);
+        font-family: 'Monaco', monospace;
+        text-decoration: none;
+    }
+
+    .header-menu {
+        display: none;
+    }
+
+    .blocks {
+        margin: 40px;
+        grid-template-columns: 50%;
+        grid-template-rows: 100px 100px 100px;
+    }
+
+    .block1-inet {
+        grid-row: 1 / 2;
+    }
+
+    .imgs img {
+        max-width: 400px;
+    }
+
+    footer {
+        font-size: 1.75rem;
+        margin: 20px;
+        border-top: 1px solid var(--color2);
+    }
+}
