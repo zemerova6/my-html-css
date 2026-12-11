@@ -96,12 +96,10 @@ ol, ul {
 
 pre {
     font-size: 2.5rem;
-    white-space: pre-wrap;
 }
 
 code {
     color: pink;
-    white-space: pre-wrap;
 }
 
 dfn {
