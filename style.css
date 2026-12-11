@@ -82,7 +82,7 @@ h2 {
     padding-bottom: 20px;
 }
 
-p, ol, ul{
+p, ol, ul, .nested {
     font-size: 2.5rem;
     font-family: 'Monaco', monospace;
     padding-left: 40px;
