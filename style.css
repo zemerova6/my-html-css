@@ -96,10 +96,12 @@ ol, ul {
 
 pre {
     font-size: 2.5rem;
+    white-space: pre-wrap;
 }
 
 code {
     color: pink;
+    white-space: pre-wrap;
 }
 
 dfn {
@@ -221,6 +223,10 @@ dfn {
 
     .header-menu {
         display: none;
+    }
+
+    aside {
+        margin: 20px 0;
     }
 
     .blocks {
