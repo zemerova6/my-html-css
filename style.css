@@ -223,10 +223,6 @@ dfn {
         display: none;
     }
 
-    .internal-menu {
-        gap: 16px;
-    }
-
     .blocks {
         margin: 40px;
         grid-template-columns: 70%;
