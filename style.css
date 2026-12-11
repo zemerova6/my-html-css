@@ -225,6 +225,7 @@ dfn {
 
     .internal-menu {
         gap: 16px;
+        display: block;
     }
 
     .blocks {
